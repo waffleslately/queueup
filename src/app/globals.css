@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+@media print {
+  @page {
+    margin: 14mm;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #000000;
+  }
+
+  .print-sheet {
+    max-width: none;
+    padding: 0;
+  }
+}

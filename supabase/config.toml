@@ -1,0 +1,11 @@
+# QueueUp local Supabase CLI configuration reference.
+# For hosted Supabase, configure the same Auth settings in the Dashboard.
+project_id = "queueup"
+
+[auth]
+enable_anonymous_sign_ins = true
+
+[auth.rate_limit]
+# Default is 30/hour/IP. Raised here so the 50+ simultaneous anonymous user tests can run.
+# Lower this (and/or enable CAPTCHA) for production.
+anonymous_users = 500
